@@ -644,7 +644,7 @@ int main() {
 
 ##### Output Soal 1
 
-![Screenshot Output Unguided 1_1](https://github.com/ericstwn/109082500197_Eric-Setiawan_Modul-3/blob/main/109082500197_ERIC%20SETIAWAN_MODUL%203/MODUL%203/Output/soal1.png)
+![Screenshot Output Unguided 1_1](https://github.com/ericstwn/109082500197_Eric-Setiawan_Modul-4/blob/main/109082500197_ERIC%20SETIAWAN_MODUL%204/MODUL%204/Output/soal1.png)
 
 ## penjelasan unguided 1
 Program ini lanjutan dari singly linked list sebelumnya, sekarang ditambah fitur cari data dan jumlahin isinya. Kodenya dipecah jadi tiga file. singlylist2.h isinya struct elmlist, struct List, dan daftar fungsi. File .cpp fungsinya berisi createList, alokasi, insertFirst, dan printInfo buat bikin dan nampilin list, ditambah findElm buat nyari angka satu per satu dari depan, dan sumInfo buat jumlahin semua isinya. main.cpp masukin angka 2, 0, 8, 12, dan 9 dari depan, jadi yang tampil 9 12 8 0 2. Setelah itu program nyari angka 8 (ketemu), lalu ngitung totalnya yaitu 31.
